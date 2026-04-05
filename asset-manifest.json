@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/check/static/css/main.5c2b9151.css",
+    "main.js": "/check/static/js/main.6e884d9a.js",
+    "static/media/honeybunny.mpeg": "/check/static/media/honeybunny.f84bdf2aa5eaed47e231.mpeg",
+    "static/media/babee2.gif": "/check/static/media/babee2.96d7c7615267378f532f.gif",
+    "static/media/trytry4.gif": "/check/static/media/trytry4.28c20caf8f3059de318b.gif",
+    "static/media/hello.gif": "/check/static/media/hello.d5d03316e878319898e9.gif",
+    "static/media/youaremin1.png": "/check/static/media/youaremin1.850988b39e5abe2020f0.png",
+    "static/media/whatshouldido.png": "/check/static/media/whatshouldido.f9c10e867b43e02c5122.png",
+    "static/media/iknowyouwont.gif": "/check/static/media/iknowyouwont.d410e1c271f664c53899.gif",
+    "static/media/iloveu1.gif": "/check/static/media/iloveu1.2b077e10fe495f0a8416.gif",
+    "static/media/trytry6.gif": "/check/static/media/trytry6.9ed955b4d875e98e4900.gif",
+    "static/media/trytry7.gif": "/check/static/media/trytry7.9ed955b4d875e98e4900.gif",
+    "static/media/babee1.gif": "/check/static/media/babee1.ced679d60c69f3d1ec72.gif",
+    "static/media/iamyours.png": "/check/static/media/iamyours.1c7f03c9f3ba383cbc01.png",
+    "static/media/trytry1.gif": "/check/static/media/trytry1.0711a1a98366f1955a21.gif",
+    "static/media/trytry5.gif": "/check/static/media/trytry5.a3895e473493aaf57256.gif",
+    "static/media/seeiamsopoor.gif": "/check/static/media/seeiamsopoor.a7d86839f5a9652de4e5.gif",
+    "static/media/trytry2.gif": "/check/static/media/trytry2.3bd6064a89db95371c3a.gif",
+    "static/media/trytry3.gif": "/check/static/media/trytry3.3bd6064a89db95371c3a.gif",
+    "static/media/nowwhattodoo.gif": "/check/static/media/nowwhattodoo.66c299c625e12acc7237.gif",
+    "static/media/hugg1.png": "/check/static/media/hugg1.b7279ede1cba00821a22.png",
+    "static/media/Seriously.png": "/check/static/media/Seriously.f6c03e08a3c943bd7831.png",
+    "index.html": "/check/index.html",
+    "main.5c2b9151.css.map": "/check/static/css/main.5c2b9151.css.map",
+    "main.6e884d9a.js.map": "/check/static/js/main.6e884d9a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c2b9151.css",
+    "static/js/main.6e884d9a.js"
+  ]
+}
