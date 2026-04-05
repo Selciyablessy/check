@@ -59,6 +59,7 @@ export default function App() {
   const [noPos, setNoPos] = useState({ top: 10, left: 200 });
   const [noSize, setNoSize] = useState(15);
   const [noMoved, setNoMoved] = useState(false);
+  // eslint-disable-next-line no-unused-vars
   const [catchCount, setCatchCount] = useState(0);
   const [trytryImg, setTrytryImg] = useState(randomTrytry);
   const [playing, setPlaying] = useState(false);
